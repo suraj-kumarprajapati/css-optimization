@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kepler Repro</title>
+  <link rel="stylesheet" href="popup/css/popup.css" />
+</head>
+<body>
+  <div class="popup-header">
+    <div class="popup-logo" aria-hidden="true"></div>
+    <div class="popup-title">Kepler Capture</div>
+  </div>
+
+  <div class="popup-actions">
+    <button class="popup-action-btn" data-action="capture">
+      <span class="popup-icon popup-icon--capture" aria-hidden="true"></span>
+      <span>Capture Step Screenshot</span>
+    </button>
+    <button class="popup-action-btn" data-action="record">
+      <span class="popup-icon popup-icon--record" aria-hidden="true"></span>
+      <span>Start Workflow Recording</span>
+    </button>
+    <button class="popup-action-btn" data-action="library">
+      <span class="popup-icon popup-icon--folder" aria-hidden="true"></span>
+      <span>Open Capture Library</span>
+    </button>
+    <button class="popup-action-btn" data-action="settings">
+      <span class="popup-icon popup-icon--settings" aria-hidden="true"></span>
+      <span>Extension Settings</span>
+    </button>
+  </div>
+
+  <div id="popup-status" class="popup-status">Ready (popup.css loaded with embedded data URIs)</div>
+  <script src="popup.js"></script>
+</body>
+</html>

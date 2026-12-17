@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Kepler Repro",
+  "version": "1.0.0",
+  "description": "Reproduces CSS bloat and un-optimised asset loading in a Chrome extension",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Kepler Repro"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content-script.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "panel.html",
+        "panel.js",
+        "capture/css/*.css",
+        "capture/images/*"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

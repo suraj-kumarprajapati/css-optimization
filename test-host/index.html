@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Portal — On-Prem Host (localhost:8081)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    .customer-card {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    }
+    .customer-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      background: #e0e7ff;
+      color: #3730a3;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px 0;
+      font-size: 24px;
+    }
+    p {
+      color: #475569;
+      line-height: 1.6;
+    }
+    .customer-btn {
+      margin-top: 12px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: 1px solid #4338ca;
+      background: #4f46e5;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .customer-btn:hover {
+      background: #4338ca;
+    }
+    .customer-notes {
+      margin-top: 20px;
+      padding: 14px;
+      border-radius: 8px;
+      background: #f1f5f9;
+      font-size: 13px;
+      color: #334155;
+    }
+  </style>
+</head>
+<body>
+  <div class="customer-card">
+    <span class="customer-badge">Customer Origin: http://localhost:8081</span>
+    <h1>Acme Enterprise Dashboard</h1>
+    <p>
+      This host page simulates a customer web application on <code>localhost:8081</code> loading
+      Kepler assets from the separate CDN origin <code>http://localhost:8080/onprem-loader.js</code>.
+    </p>
+    <button id="open-panel-btn" class="customer-btn" type="button">Open Panel</button>
+    <div class="customer-notes">
+      <strong>What to inspect in DevTools:</strong>
+      <ul>
+        <li><code>Network</code>: <code>asset-manifest.json</code>, hashed CSS files with gzip from <code>:8080</code>, and any relative <code>url()</code> from text-injected <code>shadow.css</code> failing against <code>:8081</code>.</li>
+        <li><code>Coverage</code>: high percentage of unused CSS bytes in <code>panel.*.css</code> and <code>shadow.*.css</code>.</li>
+        <li><code>Performance</code>: style parsing / recalculation cost when injecting megabytes of CSS + base64 strings.</li>
+      </ul>
+    </div>
+  </div>
+  <script src="http://localhost:8080/onprem-loader.js"></script>
+</body>
+</html>

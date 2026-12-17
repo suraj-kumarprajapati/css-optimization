@@ -1,0 +1,318 @@
+/* Kepler Extension Popup CSS */
+:root {
+  --popup-icon-capture: url("../images/icons/capture.svg");
+  --popup-icon-record: url("../../Capture/images/icons/record.svg");
+  --popup-icon-folder: url("../images/icons/folder.svg");
+  --popup-icon-settings: url("../images/icons/settings.svg");
+  --popup-icon-badge: url("../images/icons/badge.png");
+}
+
+body {
+  width: 320px;
+  margin: 0;
+  padding: 14px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.popup-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #334155;
+  margin-bottom: 12px;
+}
+
+.popup-logo {
+  width: 24px;
+  height: 24px;
+  background-image: var(--popup-icon-badge);
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.popup-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.popup-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.popup-action-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #1e293b;
+  color: #f8fafc;
+  font-size: 13px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.popup-action-btn:hover {
+  background: #334155;
+  border-color: #6366f1;
+}
+
+.popup-icon {
+  width: 20px;
+  height: 20px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  flex-shrink: 0;
+}
+
+.popup-icon--capture { background-image: var(--popup-icon-capture); }
+.popup-icon--record { background-image: var(--popup-icon-record); }
+.popup-icon--folder { background-image: var(--popup-icon-folder); }
+.popup-icon--settings { background-image: var(--popup-icon-settings); }
+
+.popup-status {
+  margin-top: 12px;
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+
+/* pop :: default / btn-1 (hover) */
+.pop-default .pop-btn--v1,
+.pop-btn-1.pop-is-hover {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  margin: 0 4px 6px 0;
+  border: 1px solid rgba(0, 0, 0, 0.24);
+  border-radius: 5px;
+  background-color: rgba(240, 244, 250, 0.96);
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  box-shadow: 0 2px 5px rgba(15, 23, 42, 0.08);
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+.pop-default .pop-btn--v1:hover {
+  background-color: #eef2ff;
+  border-color: #6366f1;
+  color: #312e81;
+}
+
+
+/* pop :: compact / btn-2 (disabled) */
+.pop-compact .pop-btn--v2,
+.pop-btn-2.pop-is-disabled {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  margin: 0 0px 10px 0;
+  border: 1px solid rgba(17, 29, 43, 0.24);
+  border-radius: 6px;
+  background-color: rgba(239, 243, 249, 0.96);
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.08);
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+.pop-compact .pop-btn--v2:hover {
+  background-color: #eef2ff;
+  border-color: #6366f1;
+  color: #312e81;
+}
+
+
+/* pop :: dark / btn-3 (collapsed) */
+.pop-dark .pop-btn--v3,
+.pop-btn-3.pop-is-collapsed {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 6px 22px;
+  margin: 0 4px 2px 0;
+  border: 1px solid rgba(34, 58, 86, 0.24);
+  border-radius: 7px;
+  background-color: rgba(238, 242, 248, 0.96);
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 12px;
+  line-height: 1.45;
+  box-shadow: 0 1px 11px rgba(15, 23, 42, 0.08);
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+.pop-dark .pop-btn--v3:hover {
+  background-color: #eef2ff;
+  border-color: #6366f1;
+  color: #312e81;
+}
+
+
+/* pop :: high-contrast / btn-4 (warning) */
+.pop-high-contrast .pop-btn--v4,
+.pop-btn-4.pop-is-warning {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 10px 26px;
+  margin: 0 0px 6px 0;
+  border: 1px solid rgba(51, 87, 129, 0.24);
+  border-radius: 8px;
+  background-color: rgba(237, 241, 247, 0.96);
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  box-shadow: 0 2px 2px rgba(15, 23, 42, 0.08);
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+.pop-high-contrast .pop-btn--v4:hover {
+  background-color: #eef2ff;
+  border-color: #6366f1;
+  color: #312e81;
+}
+
+
+/* pop :: enterprise / btn-5 (active) */
+.pop-enterprise .pop-btn--v5,
+.pop-btn-5.pop-is-active {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 14px 10px;
+  margin: 0 4px 10px 0;
+  border: 1px solid rgba(68, 116, 172, 0.24);
+  border-radius: 9px;
+  background-color: rgba(236, 240, 246, 0.96);
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+  box-shadow: 0 3px 5px rgba(15, 23, 42, 0.08);
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+.pop-enterprise .pop-btn--v5:active {
+  background-color: #eef2ff;
+  border-color: #6366f1;
+  color: #312e81;
+}
+
+
+/* pop :: legacy / btn-6 (expanded) */
+.pop-legacy .pop-btn--v6,
+.pop-btn-6.pop-is-expanded {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 14px;
+  margin: 0 0px 2px 0;
+  border: 1px solid rgba(85, 145, 215, 0.24);
+  border-radius: 4px;
+  background-color: rgba(235, 239, 245, 0.96);
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 12px;
+  line-height: 1.45;
+  box-shadow: 0 1px 8px rgba(15, 23, 42, 0.08);
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+.pop-legacy .pop-btn--v6:hover {
+  background-color: #eef2ff;
+  border-color: #6366f1;
+  color: #312e81;
+}
+
+
+/* pop :: embedded / btn-7 (error) */
+.pop-embedded .pop-btn--v7,
+.pop-btn-7.pop-is-error {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 18px;
+  margin: 0 4px 6px 0;
+  border: 1px solid rgba(102, 174, 18, 0.24);
+  border-radius: 5px;
+  background-color: rgba(234, 238, 244, 0.96);
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  box-shadow: 0 2px 11px rgba(15, 23, 42, 0.08);
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+.pop-embedded .pop-btn--v7:hover {
+  background-color: #eef2ff;
+  border-color: #6366f1;
+  color: #312e81;
+}
+
+
+/* pop :: floating / btn-8 (focus) */
+.pop-floating .pop-btn--v8,
+.pop-btn-8.pop-is-focus {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  padding: 14px 22px;
+  margin: 0 0px 10px 0;
+  border: 1px solid rgba(119, 3, 61, 0.24);
+  border-radius: 6px;
+  background-color: rgba(233, 237, 243, 0.96);
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+  box-shadow: 0 3px 2px rgba(15, 23, 42, 0.08);
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+.pop-floating .pop-btn--v8:focus {
+  background-color: #eef2ff;
+  border-color: #6366f1;
+  color: #312e81;
+}
+
+
+/* pop :: default / tab-9 (selected) */
+.pop-default .pop-tab--v9,
+.pop-tab-9.pop-is-selected {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 26px;
+  margin: 0 4px 2px 0;
+  border: 1px solid rgba(136, 32, 104, 0.24);
+  border-radius: 7px;
+  background-color: rgba(232, 236, 242, 0.96);
+  color: #1e293b;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 12px;
+  line-height: 1.45;
+  box-shadow: 0 1px 5px rgba(15, 23, 42, 0.08);
+  transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+}
+.pop-default .pop-tab--v9:hover {
+  background-color: #eef2ff;
+  border-color: #6366f1;
+  color: #312e81;
+}
